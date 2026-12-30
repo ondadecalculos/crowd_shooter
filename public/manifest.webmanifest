@@ -1,0 +1,2 @@
+{ "name": "Esquadrão Fenda", "short_name": "Fenda", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
+  "background_color": "#060812", "theme_color": "#0c1026", "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

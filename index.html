@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c1026" />
+  <title>Esquadrão Fenda</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" />
+</head>
+<body>
+  <main id="app">
+    <header id="hud" hidden>
+      <div class="row">
+        <b id="round"></b><b id="count"></b><b id="res"></b>
+        <button data-act="pause" class="mini" aria-label="Pausa">⏸ Pausa</button>
+      </div>
+      <div class="row bars">
+        <label>Vida<span><i id="hp"></i><i id="shield"></i></span></label>
+        <label>Vaga<span><i id="wave"></i></span></label>
+        <label>Sobrecarga<span><i id="over"></i></span></label>
+      </div>
+      <div class="row info" id="info"></div>
+    </header>
+    <section id="stage"><canvas id="game" aria-label="Arena de jogo"></canvas></section>
+    <nav id="abilities" hidden aria-label="Habilidades"></nav>
+    <div id="overlay" hidden><div id="panel"></div></div>
+    <div id="fps"></div>
+  </main>
+  <noscript>Este jogo precisa de JavaScript.</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
